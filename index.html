@@ -17,8 +17,10 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Лилу на обложке сайта «Дети Сергея Камаза»">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="icon" type="image/png" href="assets/favicon.png" sizes="64x64">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" sizes="any">
   <link rel="preload" href="assets/fonts/rubik-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="assets/theme.js"></script>
   <script src="assets/season.js"></script>
   <link rel="stylesheet" href="assets/site.css">
   <script defer src="assets/site.js"></script>
@@ -37,7 +39,10 @@
         <a href="#arts">Арты</a>
         <a href="#rules">Правила</a>
       </nav>
-      <a class="button header-join" href="https://t.me/+Wv8dbF1w5qk0YTMy" target="_blank" rel="noopener noreferrer">В чат <i class="plane" aria-hidden="true"></i></a>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Тёмная тема" aria-pressed="false" hidden><span class="theme-symbol" aria-hidden="true"></span></button>
+        <a class="button header-join" href="https://t.me/+Wv8dbF1w5qk0YTMy" target="_blank" rel="noopener noreferrer">В чат <i class="plane" aria-hidden="true"></i></a>
+      </div>
     </div>
   </header>
 
@@ -132,18 +137,120 @@
         <div><h2 id="arts-title">Архив артов</h2><p>Иллюстрации участников сообщества.</p></div>
         <a class="button button-primary" href="https://t.me/deti_kamaza_arts" target="_blank" rel="noopener noreferrer">Архив в Telegram <i class="plane" aria-hidden="true"></i></a>
       </div>
-      <div class="archive-empty" id="archive-empty">
-        <div class="empty-frame" aria-hidden="true">✷</div>
-        <div><h3>Галерея пополнится позже</h3><p>Опубликованные работы уже можно посмотреть в Telegram-архиве.</p></div>
-      </div>
-      <ul class="gallery" id="gallery" hidden></ul>
+      <ul class="gallery" id="gallery">
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-02.webp" data-view-image data-caption="Дети Сергея Камаза · @MEYOKIN">
+            <img src="assets/arts/art-02.webp" width="640" height="640" alt="Пять девушек в школьной форме на фоне коридора. Название чата написано от руки вверху." loading="lazy" decoding="async">
+            <span>Дети Сергея Камаза</span>
+          </a>
+          <div class="gallery-credit"><span>@MEYOKIN</span><a href="https://t.me/deti_kamaza_arts/2" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «Дети Сергея Камаза» в Telegram">Источник</a></div>
+        </li>
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-03.webp" data-view-image data-caption="В школьном коридоре · @najiwzkm">
+            <img src="assets/arts/art-03.webp" width="800" height="800" alt="Пять девушек в школьной форме, одна держит красный телефон. Внизу набрано название чата." loading="lazy" decoding="async">
+            <span>В школьном коридоре</span>
+          </a>
+          <div class="gallery-credit"><span>@najiwzkm</span><a href="https://t.me/deti_kamaza_arts/3" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «В школьном коридоре» в Telegram">Источник</a></div>
+        </li>
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-04.webp" data-view-image data-caption="Набросок в школьном коридоре · @Picechks">
+            <img src="assets/arts/art-04.webp" width="800" height="797" alt="Чёрно-белый набросок пяти девушек в школьной форме с рукописным названием чата." loading="lazy" decoding="async">
+            <span>Набросок в школьном коридоре</span>
+          </a>
+          <div class="gallery-credit"><span>@Picechks</span><a href="https://t.me/deti_kamaza_arts/4" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «Набросок в школьном коридоре» в Telegram">Источник</a></div>
+        </li>
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-05.webp" data-view-image data-caption="У новогодней ёлки · @pipipop_XD">
+            <img src="assets/arts/art-05.webp" width="800" height="800" alt="Девушки возле украшенной ёлки. На переднем плане девушка в красной шапке с белой опушкой." loading="lazy" decoding="async">
+            <span>У новогодней ёлки</span>
+          </a>
+          <div class="gallery-credit"><span>@pipipop_XD</span><a href="https://t.me/deti_kamaza_arts/5" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «У новогодней ёлки» в Telegram">Источник</a></div>
+        </li>
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-06.webp" data-view-image data-caption="Два года чату · @pipipop_XD">
+            <img src="assets/arts/art-06.webp" width="800" height="800" alt="Девушки в школьной форме выглядывают из большой подарочной коробки с цифрой 2. Вокруг конфетти и шарики." loading="lazy" decoding="async">
+            <span>Два года чату</span>
+          </a>
+          <div class="gallery-credit"><span>@pipipop_XD</span><a href="https://t.me/deti_kamaza_arts/6" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «Два года чату» в Telegram">Источник</a></div>
+        </li>
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-07.webp" data-view-image data-caption="На фоне граффити · @pipipop_XD">
+            <img src="assets/arts/art-07.webp" width="800" height="800" alt="Девушки в тёмной школьной форме позируют на фоне кирпичной стены с рисунками и надписями." loading="lazy" decoding="async">
+            <span>На фоне граффити</span>
+          </a>
+          <div class="gallery-credit"><span>@pipipop_XD</span><a href="https://t.me/deti_kamaza_arts/7" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «На фоне граффити» в Telegram">Источник</a></div>
+        </li>
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-08.webp" data-view-image data-caption="Восьмое марта · @pipipop_XD × @N4tsuF4ith">
+            <img src="assets/arts/art-08.webp" width="600" height="800" alt="Девушка с гитарой протягивает красный цветок другой девушке. Вверху розовая надпись «Восьмое Марта»." loading="lazy" decoding="async">
+            <span>Восьмое марта</span>
+          </a>
+          <div class="gallery-credit"><span>@pipipop_XD × @N4tsuF4ith</span><a href="https://t.me/deti_kamaza_arts/8" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «Восьмое марта» в Telegram">Источник</a></div>
+        </li>
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-09.webp" data-view-image data-caption="Ко Дню защиты детей · @maderezss">
+            <img src="assets/arts/art-09.webp" width="800" height="545" alt="Девушка обнимает большого плюшевого кота у книжных полок. Сверху поздравление с Днём защиты детей." loading="lazy" decoding="async">
+            <span>Ко Дню защиты детей</span>
+          </a>
+          <div class="gallery-credit"><span>@maderezss</span><a href="https://t.me/deti_kamaza_arts/9?single" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «Ко Дню защиты детей» в Telegram">Источник</a></div>
+        </li>
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-10.webp" data-view-image data-caption="Плюшевый кот · @maderezss">
+            <img src="assets/arts/art-10.webp" width="800" height="545" alt="Девушка обнимает большого розового плюшевого кота рядом с книжными полками и окном." loading="lazy" decoding="async">
+            <span>Плюшевый кот</span>
+          </a>
+          <div class="gallery-credit"><span>@maderezss</span><a href="https://t.me/deti_kamaza_arts/10?single" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «Плюшевый кот» в Telegram">Источник</a></div>
+        </li>
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-11.webp" data-view-image data-caption="Девушка с манго и широкой улыбкой · @kissedbyChild">
+            <img src="assets/arts/art-11.webp" width="800" height="800" alt="Девушка в школьной форме держит манго. На лице чёрно-белая карикатурная улыбка." loading="lazy" decoding="async">
+            <span>Девушка с манго и широкой улыбкой</span>
+          </a>
+          <div class="gallery-credit"><span>@kissedbyChild</span><a href="https://t.me/deti_kamaza_arts/11?single" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «Девушка с манго и широкой улыбкой» в Telegram">Источник</a></div>
+        </li>
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-12.webp" data-view-image data-caption="Девушка с манго · @kissedbyChild">
+            <img src="assets/arts/art-12.webp" width="800" height="800" alt="Девушка в школьной форме держит по кусочку манго в каждой руке. На заднем плане крупные плоды." loading="lazy" decoding="async">
+            <span>Девушка с манго</span>
+          </a>
+          <div class="gallery-credit"><span>@kissedbyChild</span><a href="https://t.me/deti_kamaza_arts/12?single" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «Девушка с манго» в Telegram">Источник</a></div>
+        </li>
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-13.webp" data-view-image data-caption="Референс Нимбуса · @rikonya_uwu">
+            <img src="assets/arts/art-13.webp" width="600" height="800" alt="Нимбус с бирюзовой кожей и двумя рожками, рядом одноглазый звёздный питомец Мистер Горди и описание персонажа." loading="lazy" decoding="async">
+            <span>Референс Нимбуса</span>
+          </a>
+          <div class="gallery-credit"><span>@rikonya_uwu</span><a href="https://t.me/deti_kamaza_arts/13" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «Референс Нимбуса» в Telegram">Источник</a></div>
+        </li>
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-14.webp" data-view-image data-caption="Референс Усаги · @kavlerzu">
+            <img src="assets/arts/art-14.webp" width="800" height="492" alt="Усаги с радужными волосами и кардиганом с пуговицами-сердечками. Рядом зайчик-рюкзак Чио и описание персонажа." loading="lazy" decoding="async">
+            <span>Референс Усаги</span>
+          </a>
+          <div class="gallery-credit"><span>@kavlerzu</span><a href="https://t.me/deti_kamaza_arts/14" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «Референс Усаги» в Telegram">Источник</a></div>
+        </li>
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-15.webp" data-view-image data-caption="Референс Мако · @N4tsuF4ith">
+            <img src="assets/arts/art-15.webp" width="800" height="800" alt="Мако с двухцветными волосами и красной футболкой. Рядом эскиз в профиль, ролики и описание персонажа." loading="lazy" decoding="async">
+            <span>Референс Мако</span>
+          </a>
+          <div class="gallery-credit"><span>@N4tsuF4ith</span><a href="https://t.me/deti_kamaza_arts/15" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «Референс Мако» в Telegram">Источник</a></div>
+        </li>
+        <li>
+          <a class="gallery-preview" href="assets/arts/art-16.webp" data-view-image data-caption="Референс Лилу · @pipipop_XD">
+            <img src="assets/arts/art-16.webp" width="800" height="450" alt="Лилу в полный рост и в профиль, рисунок звёздочек на зубах, кролик Хрюндель и описание маскота." loading="lazy" decoding="async">
+            <span>Референс Лилу</span>
+          </a>
+          <div class="gallery-credit"><span>@pipipop_XD</span><a href="https://t.me/deti_kamaza_arts/16" target="_blank" rel="noopener noreferrer" aria-label="Источник работы «Референс Лилу» в Telegram">Источник</a></div>
+        </li>
+      </ul>
     </section>
 
     <section class="section rules" id="rules" aria-labelledby="rules-title">
       <div class="section-lead">
         <h2 id="rules-title">Правила чата</h2>
         <p>В чат вступают по заявке. Здесь собраны основные правила и порядок обращения к администрации.</p>
-        <a class="text-link" href="https://telegra.ph/Pravila-chata-09-29-80" target="_blank" rel="noopener noreferrer">Полная версия в Telegraph</a>
+        <a class="button button-primary" href="rules/">Все правила</a>
       </div>
       <div class="rule-list">
         <details><summary>Язык и общение</summary><p>Основной язык чата — русский, дополнительный — английский. Травля, дискриминация, реальные угрозы и публикация чужих личных данных без согласия запрещены.</p></details>
@@ -156,7 +263,7 @@
     <section class="section team" id="admin" aria-labelledby="team-title">
       <div class="section-heading">
         <div><h2 id="team-title">Команда чата</h2><p>Контакты из закрепа инфоканала.</p></div>
-        <a class="text-link" href="https://telegra.ph/Administraciya-09-15-15" target="_blank" rel="noopener noreferrer">Об администрации в Telegraph</a>
+        <a class="button button-primary" href="admin/">Подробнее о команде</a>
       </div>
       <ul class="team-grid">
         <li><a href="https://t.me/Is_Kano" target="_blank" rel="noopener noreferrer"><span>Создатель и владелец</span><strong>@Is_Kano</strong></a></li>
