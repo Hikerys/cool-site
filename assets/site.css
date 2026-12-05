@@ -413,11 +413,10 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 .section-anchor { position: absolute; top: 0; }
 .gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(.55rem, 1.4vw, 1.15rem); margin: 0; padding: 0; list-style: none; }
 .gallery li { display: grid; align-content: start; gap: .5rem; min-width: 0; padding: clamp(.45rem, 1vw, .75rem); border: 1px solid var(--line); border-radius: 1.1rem; background: var(--surface); }
-.gallery-preview { display: grid; gap: .5rem; border-radius: .65rem; font-weight: 750; line-height: 1.25; text-decoration: none; }
-.gallery-preview:hover span { color: var(--primary); text-decoration: underline; text-underline-offset: .15em; }
+.gallery-preview { display: block; border-radius: .65rem; }
+.gallery-preview:hover img { box-shadow: 0 0 0 2px var(--primary); }
 .gallery-preview img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border-radius: .65rem; background: var(--paper); }
-.gallery-preview span, .gallery-credit { padding-inline: .15rem; overflow-wrap: anywhere; }
-.gallery-credit { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: .6rem; color: var(--muted); font-size: .82rem; }
+.gallery-credit { display: flex; align-items: baseline; flex-wrap: wrap; column-gap: .6rem; padding-inline: .15rem; color: var(--muted); font-size: .82rem; overflow-wrap: anywhere; }
 .gallery-credit a { color: var(--primary); font-weight: 650; text-underline-offset: .17em; }
 
 .rule-list { border-top: 1px solid var(--line); }
@@ -501,10 +500,16 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 .article-block li + li { margin-top: .55rem; }
 .article-block a { color: var(--primary); text-underline-offset: .19em; }
 .article-block .button { color: var(--ink); }
+.article-block .numbered-rules { margin-top: .4rem; padding: 0; list-style: none; }
+.numbered-rules > li { display: grid; grid-template-columns: 2.85rem minmax(0, 1fr); align-items: start; column-gap: .3rem; padding: .38rem .35rem; border-radius: .5rem; }
+.numbered-rules > li + li { margin-top: .2rem; }
+.numbered-rules li ul { margin-top: .35rem; }
+.article-block .rule-number { width: fit-content; font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.article-block [id^="rule-"]:target { outline: 1px solid var(--primary); background: var(--card-one); }
 .article-ranks > div { padding: .68rem 0; border-top: 1px solid var(--line); }
 .article-ranks dt { font-weight: 750; }
 .article-ranks dd { margin-top: .15rem; color: var(--muted); }
-.article-source { align-items: center; margin: 1.25rem 0 0; }
+.article-related { align-items: center; margin: 1.25rem 0 0; }
 
 @media (max-width: 72rem) {
   .container { width: calc(100% - 3.5rem); }
