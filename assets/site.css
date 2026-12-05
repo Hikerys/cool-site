@@ -408,10 +408,6 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 .gallery-credit a { color: var(--primary); font-weight: 650; text-underline-offset: .17em; }
 
 .rule-list { border-top: 1px solid var(--line); }
-.rules-index { margin: 0; padding: 0; list-style: none; }
-.rules-index li { border-bottom: 1px solid var(--line); }
-.rules-index a { display: flex; align-items: center; min-height: 3.65rem; padding: .8rem .1rem; font-size: clamp(1rem, 1.8vw, 1.2rem); font-weight: 750; text-decoration: none; }
-.rules-index a:hover { color: var(--primary); text-decoration: underline; text-underline-offset: .19em; }
 .rule-list details { border-bottom: 1px solid var(--line); }
 .rule-list summary {
   display: flex;
