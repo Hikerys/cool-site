@@ -117,7 +117,7 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
   letter-spacing: -.09em;
   transform: rotate(-8deg);
 }
-.brand-name { font-size: .95rem; font-weight: 800; line-height: 1.06; letter-spacing: -.025em; }
+.brand-name { font-size: .95rem; font-weight: 800; line-height: 1.06; letter-spacing: -.025em; white-space: nowrap; }
 .primary-nav { display: flex; align-items: center; gap: clamp(.85rem, 3.3vw, 3.1rem); }
 .primary-nav a, .footer nav a { font-weight: 650; text-decoration: none; }
 .primary-nav a:hover, .footer nav a:hover { text-decoration: underline; text-underline-offset: .27em; }
@@ -410,6 +410,11 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
   .timeline time { grid-row: auto; }
   .section-heading { align-items: start; }
   .team-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 39.01rem) and (max-width: 54rem) {
+  .hero-intro { max-width: min(23rem, 39vw); }
+  .spark-two { left: 22%; bottom: 10%; }
 }
 
 @media (min-width: 39.01rem) and (max-width: 48rem) {
