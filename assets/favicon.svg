@@ -1,9 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <title>дети сергея камаза</title>
+  <defs>
+    <path id="rabbit" d="M21 31c-5-5-9-13-9-19 0-3 2-5 5-4 5 1 9 10 11 19 3-5 9-12 15-14 3-1 6 1 5 4-1 5-7 12-11 16 7 2 11 6 11 12 0 7-8 10-19 10-12 0-19-4-19-11 0-6 4-11 11-13Z"/>
+    <clipPath id="rabbit-outline"><use href="#rabbit"/></clipPath>
+  </defs>
   <rect x="1" y="1" width="62" height="62" rx="17" fill="#ffcf46"/>
   <rect x="4" y="4" width="56" height="56" rx="14" fill="#bb231f"/>
-  <path fill="#fff3dd" d="M23 31C17 28 12 21 11 15c-1-4 1-6 4-5 5 1 10 9 13 17 2-8 7-16 12-17 3 0 5 2 4 5-1 6-6 13-9 16 8 2 12 7 12 13 0 7-7 11-18 11-11 0-18-4-18-11 0-6 4-11 12-13Z"/>
-  <circle cx="22" cy="42" r="2.5" fill="#bb231f"/>
-  <circle cx="36" cy="42" r="2.5" fill="#bb231f"/>
-  <path fill="#ffcf46" d="M50 20c1.2 4.8 2.2 5.8 7 7-4.8 1.2-5.8 2.2-7 7-1.2-4.8-2.2-5.8-7-7 4.8-1.2 5.8-2.2 7-7Z"/>
+  <use href="#rabbit" fill="#fff3dd"/>
+  <g clip-path="url(#rabbit-outline)">
+    <path fill="#32170f" d="M7 6h15l8 21-4 5c4 2 6 6 4 10-3 7-13 9-21 4Z"/>
+    <path fill="#32170f" d="m41 12 8-2 2 8-7 4-5-4Z"/>
+    <path fill="#f88eab" d="M34 28c1-3 4-7 7-9 3-2 5 0 3 3-2 3-5 7-8 8-2 1-3 0-2-2Z"/>
+  </g>
+  <circle cx="21" cy="40" r="2.5" fill="#fff3dd"/>
+  <circle cx="38" cy="40" r="2.5" fill="#32170f"/>
+  <path fill="#f88eab" d="M26 45c0-2 7-2 7 0 0 1-2 3-3.5 3S26 46 26 45Z"/>
+  <path fill="#ffcf46" d="M52 22c1.1 4.5 2 5.4 6.5 6.5-4.5 1.1-5.4 2-6.5 6.5-1.1-4.5-2-5.4-6.5-6.5 4.5-1.1 5.4-2 6.5-6.5Z"/>
 </svg>
