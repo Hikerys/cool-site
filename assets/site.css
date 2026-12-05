@@ -420,6 +420,10 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 .gallery-credit a { color: var(--primary); font-weight: 650; text-underline-offset: .17em; }
 
 .rule-list { border-top: 1px solid var(--line); }
+.rules-index { margin: 0; padding: 0; list-style: none; }
+.rules-index li { border-bottom: 1px solid var(--line); }
+.rules-index a { display: flex; align-items: center; min-height: 3.65rem; padding: .8rem .1rem; font-size: clamp(1rem, 1.8vw, 1.2rem); font-weight: 750; text-decoration: none; }
+.rules-index a:hover { color: var(--primary); text-decoration: underline; text-underline-offset: .19em; }
 .rule-list details { border-bottom: 1px solid var(--line); }
 .rule-list summary {
   display: flex;
@@ -475,6 +479,7 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 .article-hero > p { max-width: 60ch; }
 .article-back { width: fit-content; color: var(--hero-ink); font-weight: 650; text-underline-offset: .25em; }
 .article-date { width: fit-content; color: var(--sun); font-size: .88rem; font-weight: 700; }
+.article-byline { font-style: normal; }
 .article-layout { display: grid; grid-template-columns: minmax(11rem, 1fr) minmax(0, 3fr); gap: clamp(1rem, 4vw, 4rem); width: min(100%, 73rem); margin: 2rem auto 0; align-items: start; }
 .article-toc {
   position: sticky;
@@ -500,11 +505,10 @@ h1, h2, h3, p, figure, dl, dd { margin: 0; }
 .article-block li + li { margin-top: .55rem; }
 .article-block a { color: var(--primary); text-underline-offset: .19em; }
 .article-block .button { color: var(--ink); }
-.article-block .numbered-rules { margin-top: .4rem; padding: 0; list-style: none; }
-.numbered-rules > li { display: grid; grid-template-columns: 2.85rem minmax(0, 1fr); align-items: start; column-gap: .3rem; padding: .38rem .35rem; border-radius: .5rem; }
-.numbered-rules > li + li { margin-top: .2rem; }
-.numbered-rules li ul { margin-top: .35rem; }
-.article-block .rule-number { width: fit-content; font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rules-notice { background: var(--card-one); }
+.rules-divider { margin: .75rem 0; color: var(--muted); font-size: .8rem; line-height: 1; text-align: center; }
+.article-block .rule-clause { padding: .3rem .4rem; border-radius: .5rem; }
+.article-block .rule-number { font-weight: 750; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .article-block [id^="rule-"]:target { outline: 1px solid var(--primary); background: var(--card-one); }
 .article-ranks > div { padding: .68rem 0; border-top: 1px solid var(--line); }
 .article-ranks dt { font-weight: 750; }

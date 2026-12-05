@@ -12,7 +12,7 @@
   <link rel="preload" href="../assets/fonts/rubik-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
   <script src="../assets/theme.js"></script>
   <script src="../assets/season.js"></script>
-  <link rel="stylesheet" href="../assets/site.css?v=2">
+  <link rel="stylesheet" href="../assets/site.css?v=3">
   <script defer src="../assets/site.js"></script>
 </head>
 <body class="article-page" id="top">
@@ -44,7 +44,7 @@
       <a class="article-back" href="../index.html">На главную</a>
       <p class="article-date">Опубликовано <time datetime="2026-09-29">29 сентября 2026 года</time></p>
       <h1>Правила чата</h1>
-      <p>Как общаться, что можно публиковать и куда обращаться, если нужно оспорить решение администрации.</p>
+      <address class="article-byline">дети сергея камаза</address>
     </header>
 
     <div class="article-layout">
@@ -52,198 +52,76 @@
         <h2>В этой статье</h2>
         <ul>
           <li><a href="#general">Основные положения</a></li>
-          <li><a href="#violations">Нарушения</a></li>
+          <li><a href="#violations">Нарушения, ведущие к санкциям</a></li>
           <li><a href="#member-rights">Права участников</a></li>
-          <li><a href="#penalties">Наказания</a></li>
+          <li><a href="#penalties">Система наказаний</a></li>
         </ul>
       </nav>
 
       <div class="article-body">
+        <p class="article-block rules-notice"><strong>ВНИМАНИЕ: Незнание правил не освобождает от ответственности. Правила могут изменяться без уведомления.</strong></p>
+        <p class="rules-divider" aria-hidden="true">════════════════════════</p>
         <section class="article-block" id="general" aria-labelledby="general-title">
-          <h2 id="general-title">Основные положения</h2>
-          <p>Правила могут обновляться без объявления. Участники отвечают за их соблюдение, даже если пропустили изменения или ещё с ними не ознакомились.</p>
-          <ul class="numbered-rules">
-            <li id="rule-0-1">
-              <a class="rule-number" href="#rule-0-1" aria-label="Пункт 0.1">0.1.</a>
-              <p><strong>Право владельца.</strong> Владелец и администрация могут отказать в заявке или забанить человека без объяснения причин, если считают его нежелательным для чата.</p>
-            </li>
-            <li id="rule-0-2">
-              <a class="rule-number" href="#rule-0-2" aria-label="Пункт 0.2">0.2.</a>
-              <div>
-                <p><strong>Языковая политика.</strong></p>
-                <ul>
-                  <li>Основной язык чата — русский.</li>
-                  <li>Дополнительный язык — английский.</li>
-                  <li>За постоянное общение или флуд на других языках выдают предупреждение (варн).</li>
-                </ul>
-              </div>
-            </li>
-            <li id="rule-0-3">
-              <a class="rule-number" href="#rule-0-3" aria-label="Пункт 0.3">0.3.</a>
-              <div>
-                <p><strong>Управление чатом.</strong></p>
-                <ul>
-                  <li>Чатом управляет совет администрации. В него входят младшие администраторы и все должности выше.</li>
-                  <li>Совет принимает решения совместно. Владелец действует самостоятельно только в критических или срочных случаях.</li>
-                  <li>Участники могут предлагать изменения и голосовать в официальных опросах.</li>
-                </ul>
-              </div>
-            </li>
-          </ul>
+          <h2 id="general-title">ОСНОВНЫЕ ПОЛОЖЕНИЯ</h2>
+          <p class="rule-clause" id="rule-0-1"><strong><a class="rule-number" href="#rule-0-1" aria-label="Пункт 0.1">0.1.</a> ПРАВО ВЛАДЕЛЬЦА:</strong> Владелец и Администрация имеют полное право отказать в заявке или забанить участника без объяснения причин, если сочтет его нежеланным для чата.</p>
+          <p class="rule-clause" id="rule-0-2"><strong><a class="rule-number" href="#rule-0-2" aria-label="Пункт 0.2">0.2.</a> ЯЗЫКОВАЯ ПОЛИТИКА:</strong></p>
+          <p>— Основной язык: <strong>РУССКИЙ</strong>.</p>
+          <p>— Второстепенный: <strong>АНГЛИЙСКИЙ</strong>.</p>
+          <p>— Злоупотребление другими языками (постоянное общение, флуд) карается <strong>варном</strong>.</p>
+          <p class="rule-clause" id="rule-0-3"><strong><a class="rule-number" href="#rule-0-3" aria-label="Пункт 0.3">0.3.</a> УПРАВЛЕНИЕ ЧАТОМ:</strong></p>
+          <p>— Исполнительной властью является <strong>Совет Администрации</strong> (все должности от Мл. Админа и выше).</p>
+          <p>— Решения принимаются коллегиально. Владелец действует единолично только в критических или неотложных ситуациях.</p>
+          <p>— Участники могут влиять на жизнь сообщества через предложения и участие в официальных опросах.</p>
         </section>
-
+        <p class="rules-divider" aria-hidden="true">════════════════════════</p>
         <section class="article-block" id="violations" aria-labelledby="violations-title">
-          <h2 id="violations-title">Нарушения</h2>
-          <p>В чате допускают чёрный юмор и резкие шутки. Граница проходит там, где начинаются травля и реальные угрозы.</p>
-
-          <h3 id="rule-1"><a class="rule-number" href="#rule-1" aria-label="Раздел 1">1.</a> Дискриминация</h3>
-          <ul class="numbered-rules">
-            <li id="rule-1-1">
-              <a class="rule-number" href="#rule-1-1" aria-label="Пункт 1.1">1.1.</a>
-              <p>Под запретом пропаганда ненависти или превосходства и целенаправленная травля по признаку расы, национальности, гендера, религии и другим подобным признакам.</p>
-            </li>
-          </ul>
-
-          <h3 id="rule-2"><a class="rule-number" href="#rule-2" aria-label="Раздел 2">2.</a> Материалы 18+ и неприятный контент</h3>
-          <ul class="numbered-rules">
-            <li id="rule-2-1">
-              <a class="rule-number" href="#rule-2-1" aria-label="Пункт 2.1">2.1.</a>
-              <p>К бану ведут публикации сексуальных материалов с детьми или изображениями с характерными детскими чертами, расчленёнки (гуро), снаффа, зоофилии и экстремального насилия.</p>
-            </li>
-            <li id="rule-2-2">
-              <a class="rule-number" href="#rule-2-2" aria-label="Пункт 2.2">2.2.</a>
-              <p>Разрешённые материалы для взрослых и изображения, которые могут вызвать отвращение, обязательно скрывают под спойлером.</p>
-            </li>
-          </ul>
-
-          <h3 id="rule-3"><a class="rule-number" href="#rule-3" aria-label="Раздел 3">3.</a> Аудио, видео, спам и реакции</h3>
-          <ul class="numbered-rules">
-            <li id="rule-3-1">
-              <a class="rule-number" href="#rule-3-1" aria-label="Пункт 3.1">3.1.</a>
-              <p>К голосовым сообщениям и видео со стонами, криками или резкими звуками нужно добавить текстовое предупреждение.</p>
-            </li>
-            <li id="rule-3-2">
-              <a class="rule-number" href="#rule-3-2" aria-label="Пункт 3.2">3.2.</a>
-              <p>Запрещено засорять чат повторяющимися сообщениями, бессмысленными символами или ботами.</p>
-            </li>
-            <li id="rule-3-3">
-              <a class="rule-number" href="#rule-3-3" aria-label="Пункт 3.3">3.3.</a>
-              <p>Массовые реакции к сообщениям подряд считаются флудом. Реагировать на отдельные сообщения из разных частей чата можно.</p>
-            </li>
-          </ul>
-
-          <h3 id="rule-4"><a class="rule-number" href="#rule-4" aria-label="Раздел 4">4.</a> Оскорбления, провокации и угрозы</h3>
-          <ul class="numbered-rules">
-            <li id="rule-4-1">
-              <a class="rule-number" href="#rule-4-1" aria-label="Пункт 4.1">4.1.</a>
-              <p>Наказуемы жестокие личные оскорбления и реальные угрозы жизни, здоровью, имуществу или безопасности. Сюда входят угрозы раскрыть личность человека или добиться блокировки его аккаунта.</p>
-            </li>
-            <li id="rule-4-2">
-              <a class="rule-number" href="#rule-4-2" aria-label="Пункт 4.2">4.2.</a>
-              <p>Провокации, рассчитанные на бурную реакцию, становятся нарушением, если провокатор продолжает после того, как собеседник явно показал, что ему неприятно.</p>
-            </li>
-            <li id="rule-4-3">
-              <a class="rule-number" href="#rule-4-3" aria-label="Пункт 4.3">4.3.</a>
-              <p>Запрещены агрессивные шутки, издёвки и оскорбления в адрес родственников участников. В разговоре их можно упоминать нейтрально.</p>
-            </li>
-          </ul>
-
-          <h3 id="rule-5"><a class="rule-number" href="#rule-5" aria-label="Раздел 5">5.</a> Личные данные и репутация</h3>
-          <ul class="numbered-rules">
-            <li id="rule-5-1">
-              <a class="rule-number" href="#rule-5-1" aria-label="Пункт 5.1">5.1.</a>
-              <p>Раскрытие чужих личных данных без согласия ведёт к бану. Это включает номера телефонов, адреса и фотографии, в том числе людей вне чата.</p>
-            </li>
-            <li id="rule-5-2">
-              <a class="rule-number" href="#rule-5-2" aria-label="Пункт 5.2">5.2.</a>
-              <p>Запрещено распространять ложные или намеренно искажённые сведения, которые могут навредить репутации участника.</p>
-            </li>
-          </ul>
-
-          <h3 id="rule-6"><a class="rule-number" href="#rule-6" aria-label="Раздел 6">6.</a> Реклама и ссылки</h3>
-          <ul class="numbered-rules">
-            <li id="rule-6-1">
-              <a class="rule-number" href="#rule-6-1" aria-label="Пункт 6.1">6.1.</a>
-              <p>Собственные чаты, каналы, коммерческие проекты и услуги разрешается рекламировать только с согласия главного администратора.</p>
-            </li>
-            <li id="rule-6-2">
-              <a class="rule-number" href="#rule-6-2" aria-label="Пункт 6.2">6.2.</a>
-              <p>Ссылками на новости, YouTube, TikTok и другие некоммерческие материалы делиться можно.</p>
-            </li>
-          </ul>
-
-          <h3 id="rule-7"><a class="rule-number" href="#rule-7" aria-label="Раздел 7">7.</a> Общение с администрацией</h3>
-          <ul class="numbered-rules">
-            <li id="rule-7-1">
-              <a class="rule-number" href="#rule-7-1" aria-label="Пункт 7.1">7.1.</a>
-              <p>Прямые требования модераторов и администраторов обязательны.</p>
-            </li>
-            <li id="rule-7-2">
-              <a class="rule-number" href="#rule-7-2" aria-label="Пункт 7.2">7.2.</a>
-              <p>Публичные пререкания и сарказм по поводу действий команды могут привести к наказанию. Претензии направляют в личных сообщениях.</p>
-            </li>
-          </ul>
-
-          <h3 id="rule-8"><a class="rule-number" href="#rule-8" aria-label="Раздел 8">8.</a> Обход правил</h3>
-          <ul class="numbered-rules">
-            <li id="rule-8-1">
-              <a class="rule-number" href="#rule-8-1" aria-label="Пункт 8.1">8.1.</a>
-              <p>Администрация может пресекать деструктивное поведение, в том числе попытки воспользоваться пробелами в правилах.</p>
-            </li>
-          </ul>
+          <h2 id="violations-title">НАРУШЕНИЯ, ВЕДУЩИЕ К САНКЦИЯМ</h2>
+          <p><em>В чате действует принцип «Можно всё, но знайте меру». Черный юмор и оскорбления допускаются, но не должны переходить в травлю или реальные угрозы.</em></p>
+          <h3 id="rule-1"><strong><a class="rule-number" href="#rule-1" aria-label="Раздел 1">1.</a> РАСИЗМ, СЕКСИЗМ И ДИСКРИМИНАЦИЯ</strong></h3>
+          <p class="rule-clause" id="rule-1-1">— <a class="rule-number" href="#rule-1-1" aria-label="Пункт 1.1">1.1.</a> Строго наказуемы: Серьезная пропаганда ненависти или превосходства, а также целенаправленная травля участника по признаку расы, национальности, гендера, религии и т.д.</p>
+          <h3 id="rule-2"><strong><a class="rule-number" href="#rule-2" aria-label="Раздел 2">2.</a> 18+ И НЕПРИЕМЛЕМЫЙ КОНТЕНТ</strong></h3>
+          <p class="rule-clause" id="rule-2-1">— <a class="rule-number" href="#rule-2-1" aria-label="Пункт 2.1">2.1.</a> СТРОГО ЗАПРЕЩЕНЫ (БАН): Детская порнография (детское лицо, маленькие конечности, низкий рост), расчлененка (гуро), снафф, зоофилия, экстремальное насилие.</p>
+          <p class="rule-clause" id="rule-2-2">— <a class="rule-number" href="#rule-2-2" aria-label="Пункт 2.2">2.2.</a> Обязательно под спойлер: Обычные материалы 18+ (порно/эротика) и контент, вызывающий отвращение (пятки, болячки и т.д.).</p>
+          <h3 id="rule-3"><strong><a class="rule-number" href="#rule-3" aria-label="Раздел 3">3.</a> МЕДИА И ФЛУД</strong></h3>
+          <p class="rule-clause" id="rule-3-1">— <a class="rule-number" href="#rule-3-1" aria-label="Пункт 3.1">3.1.</a> Раздражающие аудио: Голосовые/видео со стонами, криками, резкими звуками. Допустимо только с текстовым предупреждением о содержимом.</p>
+          <p class="rule-clause" id="rule-3-2">— <a class="rule-number" href="#rule-3-2" aria-label="Пункт 3.2">3.2.</a> Спам/Флуд: Многократное повторение сообщений, бессмысленные символы, использование ботов.</p>
+          <p class="rule-clause" id="rule-3-3">— <a class="rule-number" href="#rule-3-3" aria-label="Пункт 3.3">3.3.</a> Спам реакциями: Массовая простановка реакций на сообщения подряд приравнивается к флуду. Ставить реакции на разные сообщения в разных частях чата — разрешено.</p>
+          <h3 id="rule-4"><strong><a class="rule-number" href="#rule-4" aria-label="Раздел 4">4.</a> ОСКОРБЛЕНИЯ И АГРЕССИЯ</strong></h3>
+          <p class="rule-clause" id="rule-4-1">— <a class="rule-number" href="#rule-4-1" aria-label="Пункт 4.1">4.1.</a> Наказуемы: Жестокие личные оскорбления и реальные угрозы, касающиеся жизни, здоровью, имущества или личной безопасности (включая деанон, снос аккаунтов и т.д.).</p>
+          <p class="rule-clause" id="rule-4-2">— <a class="rule-number" href="#rule-4-2" aria-label="Пункт 4.2">4.2.</a> Наказуемо: Байт, рейджбайт, провокации и другие сообщения, вызывающие бурную реакцию, если подобное поведение продолжается, несмотря на явный дискомфорт собеседника.</p>
+          <p class="rule-clause" id="rule-4-3">— <a class="rule-number" href="#rule-4-3" aria-label="Пункт 4.3">4.3.</a> Наказуемо: Любые формы агрессивного стеба, оскорблений или издевательских «приколов» в адрес родственников участников. Нейтральное упоминание в контексте беседы (без цели задеть или спровоцировать) нарушением не считается.</p>
+          <h3 id="rule-5"><strong><a class="rule-number" href="#rule-5" aria-label="Раздел 5">5.</a> КОНФИДЕНЦИАЛЬНОСТЬ И РЕПУТАЦИЯ</strong></h3>
+          <p class="rule-clause" id="rule-5-1">— <a class="rule-number" href="#rule-5-1" aria-label="Пункт 5.1">5.1.</a> СТРОГО ЗАПРЕЩЕН (БАН): Слив любых личных данных (телефоны, адреса, фото) без разрешения человека (даже если он не в чате).</p>
+          <p class="rule-clause" id="rule-5-2">— <a class="rule-number" href="#rule-5-2" aria-label="Пункт 5.2">5.2.</a> Запрещено: Распространение ложных или намеренно искажённых сведений об участнике, способных нанести ущерб его репутации.</p>
+          <h3 id="rule-6"><strong><a class="rule-number" href="#rule-6" aria-label="Раздел 6">6.</a> РЕКЛАМА И КОММЕРЦИЯ</strong></h3>
+          <p class="rule-clause" id="rule-6-1">— <a class="rule-number" href="#rule-6-1" aria-label="Пункт 6.1">6.1.</a> Запрещено: Реклама своих каналов, чатов, коммерческих проектов или услуг без согласования с Главным Админом.</p>
+          <p class="rule-clause" id="rule-6-2">— <a class="rule-number" href="#rule-6-2" aria-label="Пункт 6.2">6.2.</a> Разрешено: Делиться ссылками на новости, YouTube, TikTok и прочие некоммерческие материалы.</p>
+          <h3 id="rule-7"><strong><a class="rule-number" href="#rule-7" aria-label="Раздел 7">7.</a> АДМИНИСТРАЦИЯ </strong></h3>
+          <p class="rule-clause" id="rule-7-1">— <a class="rule-number" href="#rule-7-1" aria-label="Пункт 7.1">7.1.</a> Неподчинение: Игнорирование прямых требований модераторов и администраторов.</p>
+          <p class="rule-clause" id="rule-7-2">— <a class="rule-number" href="#rule-7-2" aria-label="Пункт 7.2">7.2.</a> Пререкания: Публичные споры и сарказм в адрес действий Администрации (претензии — в ЛС).</p>
+          <h3 id="rule-8"><strong><a class="rule-number" href="#rule-8" aria-label="Раздел 8">8.</a> ОБХОД ПРАВИЛ</strong></h3>
+          <p class="rule-clause" id="rule-8-1">— <a class="rule-number" href="#rule-8-1" aria-label="Пункт 8.1">8.1.</a> Любые действия, которые Администрация сочтет деструктивными, включая использование лазеек в правилах.</p>
         </section>
-
+        <p class="rules-divider" aria-hidden="true">════════════════════════</p>
         <section class="article-block" id="member-rights" aria-labelledby="member-rights-title">
-          <h2 id="member-rights-title">Права участников</h2>
-
-          <h3 id="rule-9"><a class="rule-number" href="#rule-9" aria-label="Раздел 9">9.</a> Апелляция</h3>
-          <ul class="numbered-rules">
-            <li id="rule-9-1">
-              <a class="rule-number" href="#rule-9-1" aria-label="Пункт 9.1">9.1.</a>
-              <p>Любой участник может попросить главного администратора пересмотреть наказание.</p>
-            </li>
-            <li id="rule-9-2">
-              <a class="rule-number" href="#rule-9-2" aria-label="Пункт 9.2">9.2.</a>
-              <p>В личном сообщении подробно опишите ситуацию, изложите аргументы и приложите подтверждения. Эмоциональные обвинения без доказательств оставляют без рассмотрения.</p>
-            </li>
-          </ul>
-
-          <h3 id="rule-10"><a class="rule-number" href="#rule-10" aria-label="Раздел 10">10.</a> Обратная связь и жалобы</h3>
-          <ul class="numbered-rules">
-            <li id="rule-10-1">
-              <a class="rule-number" href="#rule-10-1" aria-label="Пункт 10.1">10.1.</a>
-              <p>Работу команды можно критиковать с опорой на факты и доводы.</p>
-            </li>
-            <li id="rule-10-2">
-              <a class="rule-number" href="#rule-10-2" aria-label="Пункт 10.2">10.2.</a>
-              <p>Безосновательная агрессия и оскорбления рассматриваются по <a href="#rule-7-2">пункту 7.2</a>.</p>
-            </li>
-            <li id="rule-10-3">
-              <a class="rule-number" href="#rule-10-3" aria-label="Пункт 10.3">10.3.</a>
-              <p>Жалобу на модератора или администратора отправляют главному администратору в личные сообщения. Соберите всё в одном сообщении и приложите доказательства, например скриншоты или пересланные сообщения. Подтверждения обязательны.</p>
-            </li>
-          </ul>
-
-          <h3 id="rule-11"><a class="rule-number" href="#rule-11" aria-label="Раздел 11">11.</a> Участие в команде</h3>
-          <ul class="numbered-rules">
-            <li id="rule-11-1">
-              <a class="rule-number" href="#rule-11-1" aria-label="Пункт 11.1">11.1.</a>
-              <p>Активный участник, который соблюдает нормы общения, может претендовать на роль модератора или администратора.</p>
-            </li>
-            <li id="rule-11-2">
-              <a class="rule-number" href="#rule-11-2" aria-label="Пункт 11.2">11.2.</a>
-              <p>Заявки рассматривают при выполнении всех <a href="../admin/#join-team">условий набора</a>.</p>
-            </li>
-          </ul>
+          <h2 id="member-rights-title">ПРАВА УЧАСТНИКОВ</h2>
+          <h3 id="rule-9"><strong><a class="rule-number" href="#rule-9" aria-label="Раздел 9">9.</a> ​АПЕЛЛЯЦИЯ И ОБЖАЛОВАНИЕ</strong></h3>
+          <p class="rule-clause" id="rule-9-1">— <a class="rule-number" href="#rule-9-1" aria-label="Пункт 9.1">9.1.</a> Право на пересмотр: Каждый участник имеет право оспорить выданное наказание, обратившись в ЛС к Главному Админу.</p>
+          <p class="rule-clause" id="rule-9-2">— <a class="rule-number" href="#rule-9-2" aria-label="Пункт 9.2">9.2.</a> Формат: Жалоба должна быть конструктивной, развернутой и содержать аргументы в вашу пользу. Эмоциональные вбросы без доказательств не рассматриваются.</p>
+          <h3 id="rule-10"><strong><a class="rule-number" href="#rule-10" aria-label="Раздел 10">10.</a> ​ОБРАТНАЯ СВЯЗЬ И КРИТИКА</strong></h3>
+          <p class="rule-clause" id="rule-10-1">— <a class="rule-number" href="#rule-10-1" aria-label="Пункт 10.1">10.1.</a> Конструктив: Допускается выражение недовольства работой Администрации, если оно подкреплено фактами и логическими доводами.</p>
+          <p class="rule-clause" id="rule-10-2">— <a class="rule-number" href="#rule-10-2" aria-label="Пункт 10.2">10.2.</a> Ограничения: Критика не должна превращаться в деструктивный хейт. Пустое осуждение или необоснованная агрессия приравниваются к <a href="#rule-7-2">пункту 7.2</a>.</p>
+          <p class="rule-clause" id="rule-10-3">— <a class="rule-number" href="#rule-10-3" aria-label="Пункт 10.3">10.3.</a> Жалобы на состав: На действия модераторов или администраторов можно пожаловаться в ЛС Главному Админу одним сообщением с обязательным приложением доказательств (скриншоты, пересылки сообщений). Жалобы без фактических подтверждений не рассматриваются.</p>
+          <h3 id="rule-11"><strong><a class="rule-number" href="#rule-11" aria-label="Раздел 11">11.</a> ​КАРЬЕРНЫЙ РОСТ</strong></h3>
+          <p class="rule-clause" id="rule-11-1">— <a class="rule-number" href="#rule-11-1" aria-label="Пункт 11.1">11.1.</a> Набор в команду: Каждый активный и адекватный участник может претендовать на пост модератора или администратора.</p>
+          <p class="rule-clause" id="rule-11-2">— <a class="rule-number" href="#rule-11-2" aria-label="Пункт 11.2">11.2.</a> Порядок подачи: Заявки принимаются при строгом соответствии критериям. Подробности и требования изложены в отдельной статье «Администрация».</p>
         </section>
-
+        <p class="rules-divider" aria-hidden="true">════════════════════════</p>
         <section class="article-block" id="penalties" aria-labelledby="penalties-title">
-          <h2 id="penalties-title">Наказания</h2>
-          <ul>
-            <li>За три предупреждения ограничивают возможность писать в чате на три дня.</li>
-            <li>Если участник снова набирает три предупреждения, администрация рассматривает бан.</li>
-          </ul>
-          <p>Администрация определяет вид и срок наказания с учётом обстоятельств. Она может применить меры и за действия, которые прямо не описаны в правилах.</p>
+          <h2 id="penalties-title">СИСТЕМА НАКАЗАНИЙ</h2>
+          <p><strong>• 3 ВАРНА → МУТ на 3 дня.</strong></p>
+          <p><strong>• Повторное накопление 3 ВАРНОВ → РАССМОТРЕНИЕ БАНА.</strong></p>
+          <p><strong>ВАЖНО:</strong> Администрация вправе применять санкции и определять срок наказания на свое усмотрение и на основе контекста, даже за неописанные в правилах действия.</p>
         </section>
 
         <div class="actions article-related">
